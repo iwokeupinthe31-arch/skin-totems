@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "skintotems",
+  "version": "${version}",
+  "name": "Skin Totems",
+  "description": "Totems of Undying show the skin of the player holding them.",
+  "environment": "client",
+  "entrypoints": { "client": ["com.example.skintotems.SkinTotemsClient"] },
+  "mixins": [ { "config": "skintotems.mixins.json", "environment": "client" } ],
+  "depends": { "fabricloader": ">=0.18.0", "minecraft": "~1.21.11", "java": ">=21" }
+}
